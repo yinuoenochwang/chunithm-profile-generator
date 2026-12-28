@@ -2,7 +2,7 @@
 
 Create a player badge in the style of CHUNITHM’s top-left gameplay panel. Customize your name, level, rating, team, character, and song title, then save the result as a PNG or SVG.
 
-**[Open Badge Studio](https://yinuoenochwang.github.io/chunithm-profile-generator/)** · [Download the offline editor](https://github.com/yinuoenochwang/chunithm-profile-generator/raw/refs/heads/gh-pages/CHUNITHM-Badge-Studio.html) · [Compare with gameplay](docs/comparison.png)
+**[Open Badge Studio](https://yinuoenochwang.github.io/chunithm-profile-generator/)** · [Use offline](#use-offline) · [Compare with gameplay](docs/comparison.png)
 
 [![Example CHUNITHM badge with a rainbow team bar, a MASTER song title, and a 16.75 rating](docs/preview.png)](https://yinuoenochwang.github.io/chunithm-profile-generator/)
 
@@ -13,10 +13,14 @@ Create a player badge in the style of CHUNITHM’s top-left gameplay panel. Cust
 3. Pick a character and plate in **Artwork** or import your own image. Use **Ranks** for class and battle emblems, and **Extras** for the team bar and ticket.
 4. Select an export size from 1× to 4×. Download a **PNG** to share, or an **SVG** to keep the text scalable. **Save project** gives you a JSON file you can reopen later.
 
-The editor runs in your browser. It requires no account and does not send your badge details or uploaded images to a server. For offline use, download the single HTML file and open it in a browser.
+The editor runs in your browser. It requires no account and does not send your badge details or uploaded images to a server.
 
 > [!TIP]
 > When editing a gameplay screenshot, share the flattened PNG. Project files, design codes, and SVGs can retain the original pixels behind your edits.
+
+## Use offline
+
+Open [Badge Studio](https://yinuoenochwang.github.io/chunithm-profile-generator/) and click **Download offline** at the bottom of the page. Open the downloaded `CHUNITHM-Badge-Studio.html` in your browser. The file includes all the artwork and song titles. To move a design between the site and the offline editor, use **Save project** and **Open**.
 
 ## Run locally
 
