@@ -1,0 +1,600 @@
+Group	Name	Source
+Cabinet	mate title	https://info-chunithm.sega.jp/wp-content/uploads/2099/12/12a002f574a87b4b15b5412c31d6c9d9.png
+Cabinet	mate lv	https://info-chunithm.sega.jp/wp-content/uploads/2099/12/12a002f574a87b4b15b5412c31d6c9d9.png
+Cabinet	mate level2	https://info-chunithm.sega.jp/wp-content/uploads/2099/12/12a002f574a87b4b15b5412c31d6c9d9.png
+Cabinet	mate char0	https://info-chunithm.sega.jp/wp-content/uploads/2099/12/12a002f574a87b4b15b5412c31d6c9d9.png
+Cabinet	mate char1	https://info-chunithm.sega.jp/wp-content/uploads/2099/12/12a002f574a87b4b15b5412c31d6c9d9.png
+Cabinet	mate char2	https://info-chunithm.sega.jp/wp-content/uploads/2099/12/12a002f574a87b4b15b5412c31d6c9d9.png
+Cabinet	mate char3	https://info-chunithm.sega.jp/wp-content/uploads/2099/12/12a002f574a87b4b15b5412c31d6c9d9.png
+Cabinet	mate char4	https://info-chunithm.sega.jp/wp-content/uploads/2099/12/12a002f574a87b4b15b5412c31d6c9d9.png
+Cabinet	mate char5	https://info-chunithm.sega.jp/wp-content/uploads/2099/12/12a002f574a87b4b15b5412c31d6c9d9.png
+Cabinet	mate char6	https://info-chunithm.sega.jp/wp-content/uploads/2099/12/12a002f574a87b4b15b5412c31d6c9d9.png
+Cabinet	mate char7	https://info-chunithm.sega.jp/wp-content/uploads/2099/12/12a002f574a87b4b15b5412c31d6c9d9.png
+Cabinet	mate rating	https://info-chunithm.sega.jp/wp-content/uploads/2099/12/12a002f574a87b4b15b5412c31d6c9d9.png
+Cabinet	mate num0	https://info-chunithm.sega.jp/wp-content/uploads/2099/12/12a002f574a87b4b15b5412c31d6c9d9.png
+Cabinet	mate num1	https://info-chunithm.sega.jp/wp-content/uploads/2099/12/12a002f574a87b4b15b5412c31d6c9d9.png
+Cabinet	mate num2	https://info-chunithm.sega.jp/wp-content/uploads/2099/12/12a002f574a87b4b15b5412c31d6c9d9.png
+Cabinet	mate num3	https://info-chunithm.sega.jp/wp-content/uploads/2099/12/12a002f574a87b4b15b5412c31d6c9d9.png
+Cabinet	mate panel	https://info-chunithm.sega.jp/wp-content/uploads/2099/12/12a002f574a87b4b15b5412c31d6c9d9.png
+Cabinet portraits	Chuni Penguin · Mate PLUS	https://info-chunithm.sega.jp/wp-content/uploads/2099/12/12a002f574a87b4b15b5412c31d6c9d9.png
+Cabinet plates	Standard · Mate PLUS	https://info-chunithm.sega.jp/wp-content/uploads/2099/12/12a002f574a87b4b15b5412c31d6c9d9.png
+Cabinet	play teamText	https://chunithm.org/basic/images/player-card.png
+Cabinet	play team	https://chunithm.org/basic/images/player-card.png
+Cabinet	play title	https://chunithm.org/basic/images/player-card.png
+Cabinet	play lv	https://chunithm.org/basic/images/player-card.png
+Cabinet	play levelMask	https://chunithm.org/basic/images/player-card.png
+Cabinet	play char0	https://chunithm.org/basic/images/player-card.png
+Cabinet	play char1	https://chunithm.org/basic/images/player-card.png
+Cabinet	play char2	https://chunithm.org/basic/images/player-card.png
+Cabinet	play char3	https://chunithm.org/basic/images/player-card.png
+Cabinet	play char4	https://chunithm.org/basic/images/player-card.png
+Cabinet	play ratingMask	https://chunithm.org/basic/images/player-card.png
+Cabinet	play panel	https://chunithm.org/basic/images/player-card.png
+Cabinet portraits	NEW 15 · Gameplay	https://chunithm.org/basic/images/player-card.png
+Cabinet	play ticket	https://chunithm.org/basic/images/player-card.png
+Cabinet plates	Illustrated · Gameplay	https://chunithm.org/basic/images/player-card.png
+Battle	A1	https://chunithm.sega.jp/profile-maker/storage/parts/battlerank/battlerank_a1.png
+Battle	A2	https://chunithm.sega.jp/profile-maker/storage/parts/battlerank/battlerank_a2.png
+Battle	A3	https://chunithm.sega.jp/profile-maker/storage/parts/battlerank/battlerank_a3.png
+Battle	B1	https://chunithm.sega.jp/profile-maker/storage/parts/battlerank/battlerank_b1.png
+Battle	B2	https://chunithm.sega.jp/profile-maker/storage/parts/battlerank/battlerank_b2.png
+Battle	B3	https://chunithm.sega.jp/profile-maker/storage/parts/battlerank/battlerank_b4.png
+Battle	C1	https://chunithm.sega.jp/profile-maker/storage/parts/battlerank/battlerank_c1.png
+Battle	C2	https://chunithm.sega.jp/profile-maker/storage/parts/battlerank/battlerank_c2.png
+Battle	C3	https://chunithm.sega.jp/profile-maker/storage/parts/battlerank/battlerank_c3.png
+Battle	D1	https://chunithm.sega.jp/profile-maker/storage/parts/battlerank/battlerank_d1.png
+Battle	D2	https://chunithm.sega.jp/profile-maker/storage/parts/battlerank/battlerank_d2.png
+Battle	D3	https://chunithm.sega.jp/profile-maker/storage/parts/battlerank/battlerank_d3.png
+Battle	LUMINOUS1	https://chunithm.sega.jp/profile-maker/storage/parts/battlerank/battlerank_luminous1.png
+Battle	LUMINOUS2	https://chunithm.sega.jp/profile-maker/storage/parts/battlerank/battlerank_luminous2.png
+Battle	LUMINOUS3	https://chunithm.sega.jp/profile-maker/storage/parts/battlerank/battlerank_luminous3.png
+Battle	S1	https://chunithm.sega.jp/profile-maker/storage/parts/battlerank/battlerank_s1-.png
+Battle	S2	https://chunithm.sega.jp/profile-maker/storage/parts/battlerank/battlerank_s2.png
+Battle	S3	https://chunithm.sega.jp/profile-maker/storage/parts/battlerank/battlerank_s3.png
+Battle	SS1	https://chunithm.sega.jp/profile-maker/storage/parts/battlerank/battlerank_ss1.png
+Battle	SS2	https://chunithm.sega.jp/profile-maker/storage/parts/battlerank/battlerank_ss2.png
+Battle	SS3	https://chunithm.sega.jp/profile-maker/storage/parts/battlerank/battlerank_ss3.png
+Battle	SUN1	https://chunithm.sega.jp/profile-maker/storage/parts/battlerank/battlerank_sun1.png
+Battle	SUN2	https://chunithm.sega.jp/profile-maker/storage/parts/battlerank/battlerank_sun2.png
+Battle	SUN3	https://chunithm.sega.jp/profile-maker/storage/parts/battlerank/battlerank_sun3.png
+Battle	VERSE1	https://chunithm.sega.jp/profile-maker/storage/parts/battlerank/battlerank_verse1.png
+Battle	VERSE2	https://chunithm.sega.jp/profile-maker/storage/parts/battlerank/battlerank_verse2.png
+Battle	VERSE3	https://chunithm.sega.jp/profile-maker/storage/parts/battlerank/battlerank_verse3.png
+Battle	ELITE LUMINOUS	https://chunithm.sega.jp/profile-maker/storage/parts/battlerank/elite_luminous.png
+Battle	ELITE NEW	https://chunithm.sega.jp/profile-maker/storage/parts/battlerank/elite_new.png
+Battle	ELITE SUN	https://chunithm.sega.jp/profile-maker/storage/parts/battlerank/elite_sun.png
+Battle	ELITE VERSE	https://chunithm.sega.jp/profile-maker/storage/parts/battlerank/elite_verse.png
+Backdrop	Skyline 01	https://chunithm.sega.jp/profile-maker/storage/stage/bg/cat001_original01.jpg
+Backdrop	Skyline 02	https://chunithm.sega.jp/profile-maker/storage/stage/bg/cat001_original02.jpg
+Backdrop	Skyline 03	https://chunithm.sega.jp/profile-maker/storage/stage/bg/cat001_original03.jpg
+Backdrop	Skyline 04	https://chunithm.sega.jp/profile-maker/storage/stage/bg/cat001_original04.jpg
+Backdrop	Skyline 05	https://chunithm.sega.jp/profile-maker/storage/stage/bg/cat001_original05.jpg
+Backdrop	Skyline 06	https://chunithm.sega.jp/profile-maker/storage/stage/bg/cat001_original06.jpg
+Backdrop	Skyline 07	https://chunithm.sega.jp/profile-maker/storage/stage/bg/cat001_original07.jpg
+Backdrop	Skyline 08	https://chunithm.sega.jp/profile-maker/storage/stage/bg/cat001_original08.jpg
+Backdrop	Skyline 09	https://chunithm.sega.jp/profile-maker/storage/stage/bg/cat001_original09.jpg
+Backdrop	Map 01	https://chunithm.sega.jp/profile-maker/storage/stage/bg/cat002_map01.jpg
+Backdrop	Map 02	https://chunithm.sega.jp/profile-maker/storage/stage/bg/cat002_map02.jpg
+Backdrop	Map 03	https://chunithm.sega.jp/profile-maker/storage/stage/bg/cat002_map03.jpg
+Backdrop	Map 04	https://chunithm.sega.jp/profile-maker/storage/stage/bg/cat002_map04.jpg
+Backdrop	Map 05	https://chunithm.sega.jp/profile-maker/storage/stage/bg/cat002_map05.jpg
+Backdrop	Map 06	https://chunithm.sega.jp/profile-maker/storage/stage/bg/cat002_map06.jpg
+Backdrop	Map 07	https://chunithm.sega.jp/profile-maker/storage/stage/bg/cat002_map07.jpg
+Backdrop	Map 08	https://chunithm.sega.jp/profile-maker/storage/stage/bg/cat002_map08.jpg
+Backdrop	Map 09	https://chunithm.sega.jp/profile-maker/storage/stage/bg/cat002_map09.jpg
+Backdrop	Map 10	https://chunithm.sega.jp/profile-maker/storage/stage/bg/cat002_map10.jpg
+Backdrop	Map 11	https://chunithm.sega.jp/profile-maker/storage/stage/bg/cat002_map11.jpg
+Backdrop	Map 12	https://chunithm.sega.jp/profile-maker/storage/stage/bg/cat002_map12.jpg
+Backdrop	Map 13	https://chunithm.sega.jp/profile-maker/storage/stage/bg/cat002_map13.jpg
+Backdrop	Map 14	https://chunithm.sega.jp/profile-maker/storage/stage/bg/cat002_map14.jpg
+Backdrop	Map 15	https://chunithm.sega.jp/profile-maker/storage/stage/bg/cat002_map15.jpg
+Backdrop	Notes 01	https://chunithm.sega.jp/profile-maker/storage/stage/bg/cat003_notes01.jpg
+Backdrop	Notes 02	https://chunithm.sega.jp/profile-maker/storage/stage/bg/cat003_notes02.jpg
+Backdrop	Notes 03	https://chunithm.sega.jp/profile-maker/storage/stage/bg/cat003_notes03.jpg
+Backdrop	Notes 04	https://chunithm.sega.jp/profile-maker/storage/stage/bg/cat003_notes04.jpg
+Backdrop	Notes 05	https://chunithm.sega.jp/profile-maker/storage/stage/bg/cat003_notes05.jpg
+Backdrop	Notes 06	https://chunithm.sega.jp/profile-maker/storage/stage/bg/cat003_notes06.jpg
+Backdrop	Notes 07	https://chunithm.sega.jp/profile-maker/storage/stage/bg/cat003_notes07.jpg
+Backdrop	Notes 08	https://chunithm.sega.jp/profile-maker/storage/stage/bg/cat003_notes08.jpg
+Backdrop	Notes 09	https://chunithm.sega.jp/profile-maker/storage/stage/bg/cat003_notes09.jpg
+Backdrop	Notes 10	https://chunithm.sega.jp/profile-maker/storage/stage/bg/cat003_notes10.jpg
+Backdrop	Notes 11	https://chunithm.sega.jp/profile-maker/storage/stage/bg/cat003_notes11.jpg
+Backdrop	Notes 12	https://chunithm.sega.jp/profile-maker/storage/stage/bg/cat003_notes12.jpg
+Backdrop	Notes 13	https://chunithm.sega.jp/profile-maker/storage/stage/bg/cat003_notes13.jpg
+Backdrop	Notes 14	https://chunithm.sega.jp/profile-maker/storage/stage/bg/cat003_notes14.jpg
+Backdrop	Notes 15	https://chunithm.sega.jp/profile-maker/storage/stage/bg/cat003_notes15.jpg
+Backdrop	Notes 16	https://chunithm.sega.jp/profile-maker/storage/stage/bg/cat003_notes16.jpg
+Backdrop	Notes 17	https://chunithm.sega.jp/profile-maker/storage/stage/bg/cat003_notes17.jpg
+Backdrop	Notes 18	https://chunithm.sega.jp/profile-maker/storage/stage/bg/cat003_notes18.jpg
+Backdrop	Notes 19	https://chunithm.sega.jp/profile-maker/storage/stage/bg/cat003_notes19.jpg
+Backdrop	Notes 20	https://chunithm.sega.jp/profile-maker/storage/stage/bg/cat003_notes20.jpg
+Backdrop	Notes 21	https://chunithm.sega.jp/profile-maker/storage/stage/bg/cat003_notes21.jpg
+Backdrop	Notes 22	https://chunithm.sega.jp/profile-maker/storage/stage/bg/cat003_notes22.jpg
+Backdrop	Notes 23	https://chunithm.sega.jp/profile-maker/storage/stage/bg/cat003_notes23.jpg
+Backdrop	Notes 24	https://chunithm.sega.jp/profile-maker/storage/stage/bg/cat003_notes24.jpg
+Backdrop	Notes 25	https://chunithm.sega.jp/profile-maker/storage/stage/bg/cat003_notes25.jpg
+Backdrop	Notes 26	https://chunithm.sega.jp/profile-maker/storage/stage/bg/cat003_notes26.jpg
+Backdrop	Notes 27	https://chunithm.sega.jp/profile-maker/storage/stage/bg/cat003_notes27.jpg
+Backdrop	Notes 28	https://chunithm.sega.jp/profile-maker/storage/stage/bg/cat003_notes28.jpg
+Backdrop	Notes 29	https://chunithm.sega.jp/profile-maker/storage/stage/bg/cat003_notes29.jpg
+Backdrop	Notes 30	https://chunithm.sega.jp/profile-maker/storage/stage/bg/cat003_notes30.jpg
+Original	Chuni Penguin	https://chunithm.sega.jp/profile-maker/storage/chara/chunithm/thumbnail/0001_c1.png
+Original	Original 02	https://chunithm.sega.jp/profile-maker/storage/chara/chunithm/thumbnail/0002_c2.png
+Original	Original 03	https://chunithm.sega.jp/profile-maker/storage/chara/chunithm/thumbnail/0003_c3.png
+Original	Original 04	https://chunithm.sega.jp/profile-maker/storage/chara/chunithm/thumbnail/0004_c4.png
+Original	Original 05	https://chunithm.sega.jp/profile-maker/storage/chara/chunithm/thumbnail/0005_c5.png
+Original	Original 06	https://chunithm.sega.jp/profile-maker/storage/chara/chunithm/thumbnail/0006_c6.png
+Original	Original 07	https://chunithm.sega.jp/profile-maker/storage/chara/chunithm/thumbnail/0007_c7.png
+Original	Original 08	https://chunithm.sega.jp/profile-maker/storage/chara/chunithm/thumbnail/0008_c8.png
+Original	Original 09	https://chunithm.sega.jp/profile-maker/storage/chara/chunithm/thumbnail/0009_c9.png
+Original	Original 10	https://chunithm.sega.jp/profile-maker/storage/chara/chunithm/thumbnail/0010_c10.png
+Original	Original 11	https://chunithm.sega.jp/profile-maker/storage/chara/chunithm/thumbnail/0011_c11.png
+Original	Original 12	https://chunithm.sega.jp/profile-maker/storage/chara/chunithm/thumbnail/0012_c12.png
+Original	Original 13	https://chunithm.sega.jp/profile-maker/storage/chara/chunithm/thumbnail/0013_c13.png
+Original	Original 14	https://chunithm.sega.jp/profile-maker/storage/chara/chunithm/thumbnail/0014_c14.png
+Original	Original 15	https://chunithm.sega.jp/profile-maker/storage/chara/chunithm/thumbnail/0015_c15.png
+Original	Original 16	https://chunithm.sega.jp/profile-maker/storage/chara/chunithm/thumbnail/0016_c1s.png
+Original	Original 17	https://chunithm.sega.jp/profile-maker/storage/chara/chunithm/thumbnail/0017_c16.png
+Original	Original 18	https://chunithm.sega.jp/profile-maker/storage/chara/chunithm/thumbnail/0018_c17.png
+Original	Original 20	https://chunithm.sega.jp/profile-maker/storage/chara/chunithm/thumbnail/0020_c19.png
+Original	Original 21	https://chunithm.sega.jp/profile-maker/storage/chara/chunithm/thumbnail/0021_c20.png
+Original	Original 22	https://chunithm.sega.jp/profile-maker/storage/chara/chunithm/thumbnail/0022_c21.png
+Original	Original 23	https://chunithm.sega.jp/profile-maker/storage/chara/chunithm/thumbnail/0023_c22.png
+Original	Original 24	https://chunithm.sega.jp/profile-maker/storage/chara/chunithm/thumbnail/0024_c24.png
+Original	Original 25	https://chunithm.sega.jp/profile-maker/storage/chara/chunithm/thumbnail/0025_c25.png
+Original	Original 26	https://chunithm.sega.jp/profile-maker/storage/chara/chunithm/thumbnail/0026_c2s.png
+Original	Original 27	https://chunithm.sega.jp/profile-maker/storage/chara/chunithm/thumbnail/0027_c26.png
+Original	Original 28	https://chunithm.sega.jp/profile-maker/storage/chara/chunithm/thumbnail/0028_c27.png
+Original	Original 29	https://chunithm.sega.jp/profile-maker/storage/chara/chunithm/thumbnail/0029_c28.png
+Original	Original 31	https://chunithm.sega.jp/profile-maker/storage/chara/chunithm/thumbnail/0031_c30.png
+Original	Original 32	https://chunithm.sega.jp/profile-maker/storage/chara/chunithm/thumbnail/0032_c31.png
+Original	Original 33	https://chunithm.sega.jp/profile-maker/storage/chara/chunithm/thumbnail/0033_c32.png
+Original	Original 37	https://chunithm.sega.jp/profile-maker/storage/chara/chunithm/thumbnail/0037_c36.png
+Original	Original 38	https://chunithm.sega.jp/profile-maker/storage/chara/chunithm/thumbnail/0038_c37.png
+Original	Original 39	https://chunithm.sega.jp/profile-maker/storage/chara/chunithm/thumbnail/0039_c38.png
+Original	Original 40	https://chunithm.sega.jp/profile-maker/storage/chara/chunithm/thumbnail/0040_c39.png
+Original	Original 41	https://chunithm.sega.jp/profile-maker/storage/chara/chunithm/thumbnail/0041_c40.png
+Original	Original 42	https://chunithm.sega.jp/profile-maker/storage/chara/chunithm/thumbnail/0042_c41.png
+Original	Original 43	https://chunithm.sega.jp/profile-maker/storage/chara/chunithm/thumbnail/0043_c42.png
+Original	Original 44	https://chunithm.sega.jp/profile-maker/storage/chara/chunithm/thumbnail/0044_c43.png
+Original	Original 45	https://chunithm.sega.jp/profile-maker/storage/chara/chunithm/thumbnail/0045_c44.png
+Original	Original 46	https://chunithm.sega.jp/profile-maker/storage/chara/chunithm/thumbnail/0046_c45.png
+Original	Original 47	https://chunithm.sega.jp/profile-maker/storage/chara/chunithm/thumbnail/0047_c3s.png
+Original	Original 48	https://chunithm.sega.jp/profile-maker/storage/chara/chunithm/thumbnail/0048_c46.png
+AIR	AIR 01	https://chunithm.sega.jp/profile-maker/storage/chara/chunithm-air/thumbnail/0001_ca27.png
+AIR	AIR 02	https://chunithm.sega.jp/profile-maker/storage/chara/chunithm-air/thumbnail/0002_ca28.png
+AIR	AIR 03	https://chunithm.sega.jp/profile-maker/storage/chara/chunithm-air/thumbnail/0003_ca29.png
+AIR	AIR 04	https://chunithm.sega.jp/profile-maker/storage/chara/chunithm-air/thumbnail/0004_ca31.png
+AIR	AIR 05	https://chunithm.sega.jp/profile-maker/storage/chara/chunithm-air/thumbnail/0005_ca1s.png
+AIR	AIR 06	https://chunithm.sega.jp/profile-maker/storage/chara/chunithm-air/thumbnail/0006_ca32.png
+AIR	AIR 07	https://chunithm.sega.jp/profile-maker/storage/chara/chunithm-air/thumbnail/0007_ca33.png
+AIR	AIR 08	https://chunithm.sega.jp/profile-maker/storage/chara/chunithm-air/thumbnail/0008_ca34.png
+AIR	AIR 09	https://chunithm.sega.jp/profile-maker/storage/chara/chunithm-air/thumbnail/0009_ca35.png
+AIR	AIR 10	https://chunithm.sega.jp/profile-maker/storage/chara/chunithm-air/thumbnail/0010_ca36.png
+AIR	AIR 11	https://chunithm.sega.jp/profile-maker/storage/chara/chunithm-air/thumbnail/0011_ca23.png
+AIR	AIR 12	https://chunithm.sega.jp/profile-maker/storage/chara/chunithm-air/thumbnail/0012_ca24.png
+AIR	AIR 13	https://chunithm.sega.jp/profile-maker/storage/chara/chunithm-air/thumbnail/0013_ca25.png
+AIR	AIR 14	https://chunithm.sega.jp/profile-maker/storage/chara/chunithm-air/thumbnail/0014_ca26.png
+AIR	AIR 15	https://chunithm.sega.jp/profile-maker/storage/chara/chunithm-air/thumbnail/0015_ca17.png
+AIR	AIR 16	https://chunithm.sega.jp/profile-maker/storage/chara/chunithm-air/thumbnail/0016_ca18.png
+AIR	AIR 17	https://chunithm.sega.jp/profile-maker/storage/chara/chunithm-air/thumbnail/0017_ca19.png
+AIR	AIR 18	https://chunithm.sega.jp/profile-maker/storage/chara/chunithm-air/thumbnail/0018_ca20.png
+AIR	AIR 19	https://chunithm.sega.jp/profile-maker/storage/chara/chunithm-air/thumbnail/0019_ca21.png
+AIR	AIR 20	https://chunithm.sega.jp/profile-maker/storage/chara/chunithm-air/thumbnail/0020_ca13.png
+AIR	AIR 21	https://chunithm.sega.jp/profile-maker/storage/chara/chunithm-air/thumbnail/0021_ca15.png
+AIR	AIR 22	https://chunithm.sega.jp/profile-maker/storage/chara/chunithm-air/thumbnail/0022_ca2s.png
+AIR	AIR 23	https://chunithm.sega.jp/profile-maker/storage/chara/chunithm-air/thumbnail/0023_ca10.png
+AIR	AIR 24	https://chunithm.sega.jp/profile-maker/storage/chara/chunithm-air/thumbnail/0024_ca12.png
+AIR	AIR 25	https://chunithm.sega.jp/profile-maker/storage/chara/chunithm-air/thumbnail/0025_ca5.png
+AIR	AIR 26	https://chunithm.sega.jp/profile-maker/storage/chara/chunithm-air/thumbnail/0026_ca6.png
+AIR	AIR 27	https://chunithm.sega.jp/profile-maker/storage/chara/chunithm-air/thumbnail/0027_ca7.png
+AIR	AIR 28	https://chunithm.sega.jp/profile-maker/storage/chara/chunithm-air/thumbnail/0028_ca1.png
+AIR	AIR 29	https://chunithm.sega.jp/profile-maker/storage/chara/chunithm-air/thumbnail/0029_ca2.png
+AIR	AIR 30	https://chunithm.sega.jp/profile-maker/storage/chara/chunithm-air/thumbnail/0030_ca3.png
+AIR	AIR 31	https://chunithm.sega.jp/profile-maker/storage/chara/chunithm-air/thumbnail/0031_ca4.png
+AMAZON	AMAZON 01	https://chunithm.sega.jp/profile-maker/storage/chara/chunithm-amazon/thumbnail/0001_a1.png
+AMAZON	AMAZON 02	https://chunithm.sega.jp/profile-maker/storage/chara/chunithm-amazon/thumbnail/0002_a2.png
+AMAZON	AMAZON 03	https://chunithm.sega.jp/profile-maker/storage/chara/chunithm-amazon/thumbnail/0003_a3.png
+AMAZON	AMAZON 04	https://chunithm.sega.jp/profile-maker/storage/chara/chunithm-amazon/thumbnail/0004_a4.png
+AMAZON	AMAZON 05	https://chunithm.sega.jp/profile-maker/storage/chara/chunithm-amazon/thumbnail/0005_a5.png
+AMAZON	AMAZON 06	https://chunithm.sega.jp/profile-maker/storage/chara/chunithm-amazon/thumbnail/0006_a6.png
+AMAZON	AMAZON 07	https://chunithm.sega.jp/profile-maker/storage/chara/chunithm-amazon/thumbnail/0007_a7.png
+AMAZON	AMAZON 08	https://chunithm.sega.jp/profile-maker/storage/chara/chunithm-amazon/thumbnail/0008_a8.png
+AMAZON	AMAZON 09	https://chunithm.sega.jp/profile-maker/storage/chara/chunithm-amazon/thumbnail/0009_a9.png
+AMAZON	AMAZON 10	https://chunithm.sega.jp/profile-maker/storage/chara/chunithm-amazon/thumbnail/0010_a10.png
+AMAZON	AMAZON 11	https://chunithm.sega.jp/profile-maker/storage/chara/chunithm-amazon/thumbnail/0011_a19.png
+AMAZON	AMAZON 12	https://chunithm.sega.jp/profile-maker/storage/chara/chunithm-amazon/thumbnail/0012_a20.png
+AMAZON	AMAZON 13	https://chunithm.sega.jp/profile-maker/storage/chara/chunithm-amazon/thumbnail/0013_a21.png
+AMAZON	AMAZON 14	https://chunithm.sega.jp/profile-maker/storage/chara/chunithm-amazon/thumbnail/0014_a22.png
+AMAZON	AMAZON 15	https://chunithm.sega.jp/profile-maker/storage/chara/chunithm-amazon/thumbnail/0015_a23.png
+AMAZON	AMAZON 16	https://chunithm.sega.jp/profile-maker/storage/chara/chunithm-amazon/thumbnail/0016_a25.png
+AMAZON	AMAZON 17	https://chunithm.sega.jp/profile-maker/storage/chara/chunithm-amazon/thumbnail/0017_a26.png
+AMAZON	AMAZON 18	https://chunithm.sega.jp/profile-maker/storage/chara/chunithm-amazon/thumbnail/0018_a27.png
+AMAZON	AMAZON 19	https://chunithm.sega.jp/profile-maker/storage/chara/chunithm-amazon/thumbnail/0019_a28.png
+AMAZON	AMAZON 20	https://chunithm.sega.jp/profile-maker/storage/chara/chunithm-amazon/thumbnail/0020_a29.png
+AMAZON	AMAZON 21	https://chunithm.sega.jp/profile-maker/storage/chara/chunithm-amazon/thumbnail/0021_a31.png
+AMAZON	AMAZON 22	https://chunithm.sega.jp/profile-maker/storage/chara/chunithm-amazon/thumbnail/0022_a32.png
+AMAZON	AMAZON 23	https://chunithm.sega.jp/profile-maker/storage/chara/chunithm-amazon/thumbnail/0023_a33.png
+AMAZON	AMAZON 24	https://chunithm.sega.jp/profile-maker/storage/chara/chunithm-amazon/thumbnail/0024_a34.png
+AMAZON	AMAZON 25	https://chunithm.sega.jp/profile-maker/storage/chara/chunithm-amazon/thumbnail/0025_a35.png
+AMAZON	AMAZON 26	https://chunithm.sega.jp/profile-maker/storage/chara/chunithm-amazon/thumbnail/0026_a43.png
+AMAZON	AMAZON 27	https://chunithm.sega.jp/profile-maker/storage/chara/chunithm-amazon/thumbnail/0027_a44.png
+AMAZON	AMAZON 28	https://chunithm.sega.jp/profile-maker/storage/chara/chunithm-amazon/thumbnail/0028_a45.png
+AMAZON	AMAZON 29	https://chunithm.sega.jp/profile-maker/storage/chara/chunithm-amazon/thumbnail/0029_a48.png
+AMAZON	AMAZON 30	https://chunithm.sega.jp/profile-maker/storage/chara/chunithm-amazon/thumbnail/0030_a49.png
+AMAZON	AMAZON 31	https://chunithm.sega.jp/profile-maker/storage/chara/chunithm-amazon/thumbnail/0031_a50.png
+AMAZON	AMAZON 32	https://chunithm.sega.jp/profile-maker/storage/chara/chunithm-amazon/thumbnail/0032_a51.png
+CRYSTAL	CRYSTAL 01	https://chunithm.sega.jp/profile-maker/storage/chara/chunithm-crystal/thumbnail/0001_cr1.png
+CRYSTAL	CRYSTAL 02	https://chunithm.sega.jp/profile-maker/storage/chara/chunithm-crystal/thumbnail/0002_cr2.png
+CRYSTAL	CRYSTAL 03	https://chunithm.sega.jp/profile-maker/storage/chara/chunithm-crystal/thumbnail/0003_cr3.png
+CRYSTAL	CRYSTAL 04	https://chunithm.sega.jp/profile-maker/storage/chara/chunithm-crystal/thumbnail/0004_cr4.png
+CRYSTAL	CRYSTAL 05	https://chunithm.sega.jp/profile-maker/storage/chara/chunithm-crystal/thumbnail/0005_cr5.png
+CRYSTAL	CRYSTAL 06	https://chunithm.sega.jp/profile-maker/storage/chara/chunithm-crystal/thumbnail/0006_cr6.png
+CRYSTAL	CRYSTAL 07	https://chunithm.sega.jp/profile-maker/storage/chara/chunithm-crystal/thumbnail/0007_cr7.png
+CRYSTAL	CRYSTAL 08	https://chunithm.sega.jp/profile-maker/storage/chara/chunithm-crystal/thumbnail/0008_cr17.png
+CRYSTAL	CRYSTAL 09	https://chunithm.sega.jp/profile-maker/storage/chara/chunithm-crystal/thumbnail/0009_cr18.png
+CRYSTAL	CRYSTAL 10	https://chunithm.sega.jp/profile-maker/storage/chara/chunithm-crystal/thumbnail/0010_cr19.png
+CRYSTAL	CRYSTAL 11	https://chunithm.sega.jp/profile-maker/storage/chara/chunithm-crystal/thumbnail/0011_cr20.png
+CRYSTAL	CRYSTAL 12	https://chunithm.sega.jp/profile-maker/storage/chara/chunithm-crystal/thumbnail/0012_cr21.png
+CRYSTAL	CRYSTAL 15	https://chunithm.sega.jp/profile-maker/storage/chara/chunithm-crystal/thumbnail/0015_cr26.png
+CRYSTAL	CRYSTAL 16	https://chunithm.sega.jp/profile-maker/storage/chara/chunithm-crystal/thumbnail/0016_cr27.png
+CRYSTAL	CRYSTAL 17	https://chunithm.sega.jp/profile-maker/storage/chara/chunithm-crystal/thumbnail/0017_cr28.png
+CRYSTAL	CRYSTAL 18	https://chunithm.sega.jp/profile-maker/storage/chara/chunithm-crystal/thumbnail/0018_cr32.png
+CRYSTAL	CRYSTAL 19	https://chunithm.sega.jp/profile-maker/storage/chara/chunithm-crystal/thumbnail/0019_cr33.png
+CRYSTAL	CRYSTAL 20	https://chunithm.sega.jp/profile-maker/storage/chara/chunithm-crystal/thumbnail/0020_cr34.png
+CRYSTAL	CRYSTAL 21	https://chunithm.sega.jp/profile-maker/storage/chara/chunithm-crystal/thumbnail/0021_cr35.png
+CRYSTAL	CRYSTAL 22	https://chunithm.sega.jp/profile-maker/storage/chara/chunithm-crystal/thumbnail/0022_cr38.png
+CRYSTAL	CRYSTAL 23	https://chunithm.sega.jp/profile-maker/storage/chara/chunithm-crystal/thumbnail/0023_cr39.png
+CRYSTAL	CRYSTAL 24	https://chunithm.sega.jp/profile-maker/storage/chara/chunithm-crystal/thumbnail/0024_cr40.png
+CRYSTAL	CRYSTAL 26	https://chunithm.sega.jp/profile-maker/storage/chara/chunithm-crystal/thumbnail/0026_cr44.png
+CRYSTAL	CRYSTAL 28	https://chunithm.sega.jp/profile-maker/storage/chara/chunithm-crystal/thumbnail/0028_cr46.png
+CRYSTAL	CRYSTAL 29	https://chunithm.sega.jp/profile-maker/storage/chara/chunithm-crystal/thumbnail/0029_cr49.png
+CRYSTAL	CRYSTAL 30	https://chunithm.sega.jp/profile-maker/storage/chara/chunithm-crystal/thumbnail/0030_cr50.png
+CRYSTAL	CRYSTAL 31	https://chunithm.sega.jp/profile-maker/storage/chara/chunithm-crystal/thumbnail/0031_cr51.png
+LUMINOUS	LUMINOUS 01	https://chunithm.sega.jp/profile-maker/storage/chara/chunithm-luminous/thumbnail/0001_l_1_1.png
+LUMINOUS	LUMINOUS 02	https://chunithm.sega.jp/profile-maker/storage/chara/chunithm-luminous/thumbnail/0002_l_1_2.png
+LUMINOUS	LUMINOUS 03	https://chunithm.sega.jp/profile-maker/storage/chara/chunithm-luminous/thumbnail/0003_l_1_3.png
+LUMINOUS	LUMINOUS 04	https://chunithm.sega.jp/profile-maker/storage/chara/chunithm-luminous/thumbnail/0004_l_1_4.png
+LUMINOUS	LUMINOUS 05	https://chunithm.sega.jp/profile-maker/storage/chara/chunithm-luminous/thumbnail/0005_l_1_5.png
+LUMINOUS	LUMINOUS 06	https://chunithm.sega.jp/profile-maker/storage/chara/chunithm-luminous/thumbnail/0006_l_2_1.png
+LUMINOUS	LUMINOUS 07	https://chunithm.sega.jp/profile-maker/storage/chara/chunithm-luminous/thumbnail/0007_l_2_2.png
+LUMINOUS	LUMINOUS 08	https://chunithm.sega.jp/profile-maker/storage/chara/chunithm-luminous/thumbnail/0008_l_2_3.png
+LUMINOUS	LUMINOUS 09	https://chunithm.sega.jp/profile-maker/storage/chara/chunithm-luminous/thumbnail/0009_l_2_4.png
+LUMINOUS	LUMINOUS 10	https://chunithm.sega.jp/profile-maker/storage/chara/chunithm-luminous/thumbnail/0010_l_2_5.png
+LUMINOUS	LUMINOUS 11	https://chunithm.sega.jp/profile-maker/storage/chara/chunithm-luminous/thumbnail/0011_l_3_1.png
+LUMINOUS	LUMINOUS 12	https://chunithm.sega.jp/profile-maker/storage/chara/chunithm-luminous/thumbnail/0012_l_4_1.png
+LUMINOUS	LUMINOUS 13	https://chunithm.sega.jp/profile-maker/storage/chara/chunithm-luminous/thumbnail/0013_l_4_2.png
+LUMINOUS	LUMINOUS 14	https://chunithm.sega.jp/profile-maker/storage/chara/chunithm-luminous/thumbnail/0014_l_4_3.png
+LUMINOUS	LUMINOUS 15	https://chunithm.sega.jp/profile-maker/storage/chara/chunithm-luminous/thumbnail/0015_l_4_4.png
+LUMINOUS	LUMINOUS 16	https://chunithm.sega.jp/profile-maker/storage/chara/chunithm-luminous/thumbnail/0016_l_4_5.png
+LUMINOUS	LUMINOUS 17	https://chunithm.sega.jp/profile-maker/storage/chara/chunithm-luminous/thumbnail/0017_l_5_1.png
+LUMINOUS	LUMINOUS 19	https://chunithm.sega.jp/profile-maker/storage/chara/chunithm-luminous/thumbnail/0019_l_5_3.png
+LUMINOUS	LUMINOUS 20	https://chunithm.sega.jp/profile-maker/storage/chara/chunithm-luminous/thumbnail/0020_l_5_4.png
+LUMINOUS	LUMINOUS 22	https://chunithm.sega.jp/profile-maker/storage/chara/chunithm-luminous/thumbnail/0022_l_6_1.png
+LUMINOUS	LUMINOUS 23	https://chunithm.sega.jp/profile-maker/storage/chara/chunithm-luminous/thumbnail/0023_l_6_2.png
+LUMINOUS	LUMINOUS 24	https://chunithm.sega.jp/profile-maker/storage/chara/chunithm-luminous/thumbnail/0024_l_6_3.png
+LUMINOUS	LUMINOUS 25	https://chunithm.sega.jp/profile-maker/storage/chara/chunithm-luminous/thumbnail/0025_l_6_4.png
+LUMINOUS	LUMINOUS 26	https://chunithm.sega.jp/profile-maker/storage/chara/chunithm-luminous/thumbnail/0026_l_ascension_1.png
+NEW	NEW 01	https://chunithm.sega.jp/profile-maker/storage/chara/chunithm-new/thumbnail/0001_n_1a2.png
+NEW	NEW 02	https://chunithm.sega.jp/profile-maker/storage/chara/chunithm-new/thumbnail/0002_n_1a3.png
+NEW	NEW 03	https://chunithm.sega.jp/profile-maker/storage/chara/chunithm-new/thumbnail/0003_n_1a4.png
+NEW	NEW 04	https://chunithm.sega.jp/profile-maker/storage/chara/chunithm-new/thumbnail/0004_n_1a5.png
+NEW	NEW 05	https://chunithm.sega.jp/profile-maker/storage/chara/chunithm-new/thumbnail/0005_n_1a6.png
+NEW	NEW 06	https://chunithm.sega.jp/profile-maker/storage/chara/chunithm-new/thumbnail/0006_n_1a7.png
+NEW	NEW 07	https://chunithm.sega.jp/profile-maker/storage/chara/chunithm-new/thumbnail/0007_n_1a8.png
+NEW	NEW 08	https://chunithm.sega.jp/profile-maker/storage/chara/chunithm-new/thumbnail/0008_n_1a9.png
+NEW	NEW 09	https://chunithm.sega.jp/profile-maker/storage/chara/chunithm-new/thumbnail/0009_n_1a10.png
+NEW	NEW 10	https://chunithm.sega.jp/profile-maker/storage/chara/chunithm-new/thumbnail/0010_n_1b3.png
+NEW	NEW 11	https://chunithm.sega.jp/profile-maker/storage/chara/chunithm-new/thumbnail/0011_n_1b4.png
+NEW	NEW 12	https://chunithm.sega.jp/profile-maker/storage/chara/chunithm-new/thumbnail/0012_n_1b5.png
+NEW	NEW 13	https://chunithm.sega.jp/profile-maker/storage/chara/chunithm-new/thumbnail/0013_n_1b6.png
+NEW	NEW 14	https://chunithm.sega.jp/profile-maker/storage/chara/chunithm-new/thumbnail/0014_n_1b7.png
+NEW	NEW 15	https://chunithm.sega.jp/profile-maker/storage/chara/chunithm-new/thumbnail/0015_n_1b8.png
+NEW	NEW 16	https://chunithm.sega.jp/profile-maker/storage/chara/chunithm-new/thumbnail/0016_n_1b9.png
+NEW	NEW 17	https://chunithm.sega.jp/profile-maker/storage/chara/chunithm-new/thumbnail/0017_n_1b10.png
+NEW	NEW 18	https://chunithm.sega.jp/profile-maker/storage/chara/chunithm-new/thumbnail/0018_n_2_1.png
+NEW	NEW 19	https://chunithm.sega.jp/profile-maker/storage/chara/chunithm-new/thumbnail/0019_n_2_2.png
+NEW	NEW 20	https://chunithm.sega.jp/profile-maker/storage/chara/chunithm-new/thumbnail/0020_n_2_3.png
+NEW	NEW 21	https://chunithm.sega.jp/profile-maker/storage/chara/chunithm-new/thumbnail/0021_n_2_4.png
+NEW	NEW 22	https://chunithm.sega.jp/profile-maker/storage/chara/chunithm-new/thumbnail/0022_n_3_1.png
+NEW	NEW 23	https://chunithm.sega.jp/profile-maker/storage/chara/chunithm-new/thumbnail/0023_n_3_2.png
+NEW	NEW 24	https://chunithm.sega.jp/profile-maker/storage/chara/chunithm-new/thumbnail/0024_n_3_3.png
+NEW	NEW 25	https://chunithm.sega.jp/profile-maker/storage/chara/chunithm-new/thumbnail/0025_n_3_4.png
+NEW	NEW 26	https://chunithm.sega.jp/profile-maker/storage/chara/chunithm-new/thumbnail/0026_n_3_5.png
+NEW	NEW 27	https://chunithm.sega.jp/profile-maker/storage/chara/chunithm-new/thumbnail/0027_others_5.png
+NEW	NEW 28	https://chunithm.sega.jp/profile-maker/storage/chara/chunithm-new/thumbnail/0028_n_4_2.png
+NEW	NEW 29	https://chunithm.sega.jp/profile-maker/storage/chara/chunithm-new/thumbnail/0029_n_4_3.png
+NEW	NEW 30	https://chunithm.sega.jp/profile-maker/storage/chara/chunithm-new/thumbnail/0030_n_4_4.png
+NEW	NEW 31	https://chunithm.sega.jp/profile-maker/storage/chara/chunithm-new/thumbnail/0031_n_4_5.png
+NEW	NEW 32	https://chunithm.sega.jp/profile-maker/storage/chara/chunithm-new/thumbnail/0032_n_5_1.png
+NEW	NEW 33	https://chunithm.sega.jp/profile-maker/storage/chara/chunithm-new/thumbnail/0033_n_5_2.png
+NEW	NEW 34	https://chunithm.sega.jp/profile-maker/storage/chara/chunithm-new/thumbnail/0034_n_5_3.png
+NEW	NEW 35	https://chunithm.sega.jp/profile-maker/storage/chara/chunithm-new/thumbnail/0035_n_5_4.png
+NEW	NEW 36	https://chunithm.sega.jp/profile-maker/storage/chara/chunithm-new/thumbnail/0036_n_6_1.png
+NEW	NEW 37	https://chunithm.sega.jp/profile-maker/storage/chara/chunithm-new/thumbnail/0037_n_6_2.png
+NEW	NEW 38	https://chunithm.sega.jp/profile-maker/storage/chara/chunithm-new/thumbnail/0038_n_6_3.png
+NEW	NEW 39	https://chunithm.sega.jp/profile-maker/storage/chara/chunithm-new/thumbnail/0039_n_6_4.png
+NEW	NEW 40	https://chunithm.sega.jp/profile-maker/storage/chara/chunithm-new/thumbnail/0040_n_c_1.png
+NEW	NEW 41	https://chunithm.sega.jp/profile-maker/storage/chara/chunithm-new/thumbnail/0041_n_c_2.png
+PARADISE	PARADISE 01	https://chunithm.sega.jp/profile-maker/storage/chara/chunithm-paradise/thumbnail/0001_p1.png
+PARADISE	PARADISE 02	https://chunithm.sega.jp/profile-maker/storage/chara/chunithm-paradise/thumbnail/0002_p2.png
+PARADISE	PARADISE 03	https://chunithm.sega.jp/profile-maker/storage/chara/chunithm-paradise/thumbnail/0003_p3.png
+PARADISE	PARADISE 04	https://chunithm.sega.jp/profile-maker/storage/chara/chunithm-paradise/thumbnail/0004_p4.png
+PARADISE	PARADISE 05	https://chunithm.sega.jp/profile-maker/storage/chara/chunithm-paradise/thumbnail/0005_p5.png
+PARADISE	PARADISE 06	https://chunithm.sega.jp/profile-maker/storage/chara/chunithm-paradise/thumbnail/0006_p6.png
+PARADISE	PARADISE 07	https://chunithm.sega.jp/profile-maker/storage/chara/chunithm-paradise/thumbnail/0007_p7.png
+PARADISE	PARADISE 08	https://chunithm.sega.jp/profile-maker/storage/chara/chunithm-paradise/thumbnail/0008_p1s.png
+PARADISE	PARADISE 09	https://chunithm.sega.jp/profile-maker/storage/chara/chunithm-paradise/thumbnail/0009_p18.png
+PARADISE	PARADISE 10	https://chunithm.sega.jp/profile-maker/storage/chara/chunithm-paradise/thumbnail/0010_p20.png
+PARADISE	PARADISE 11	https://chunithm.sega.jp/profile-maker/storage/chara/chunithm-paradise/thumbnail/0011_p22.png
+PARADISE	PARADISE 12	https://chunithm.sega.jp/profile-maker/storage/chara/chunithm-paradise/thumbnail/0012_p23.png
+PARADISE	PARADISE 13	https://chunithm.sega.jp/profile-maker/storage/chara/chunithm-paradise/thumbnail/0013_p24.png
+PARADISE	PARADISE 14	https://chunithm.sega.jp/profile-maker/storage/chara/chunithm-paradise/thumbnail/0014_p25.png
+PARADISE	PARADISE 15	https://chunithm.sega.jp/profile-maker/storage/chara/chunithm-paradise/thumbnail/0015_p26.png
+PARADISE	PARADISE 16	https://chunithm.sega.jp/profile-maker/storage/chara/chunithm-paradise/thumbnail/0016_p27.png
+PARADISE	PARADISE 17	https://chunithm.sega.jp/profile-maker/storage/chara/chunithm-paradise/thumbnail/0017_p28.png
+PARADISE	PARADISE 18	https://chunithm.sega.jp/profile-maker/storage/chara/chunithm-paradise/thumbnail/0018_p29.png
+PARADISE	PARADISE 19	https://chunithm.sega.jp/profile-maker/storage/chara/chunithm-paradise/thumbnail/0019_p30.png
+PARADISE	PARADISE 20	https://chunithm.sega.jp/profile-maker/storage/chara/chunithm-paradise/thumbnail/0020_p31.png
+PARADISE	PARADISE 21	https://chunithm.sega.jp/profile-maker/storage/chara/chunithm-paradise/thumbnail/0021_p32.png
+PARADISE	PARADISE 22	https://chunithm.sega.jp/profile-maker/storage/chara/chunithm-paradise/thumbnail/0022_p33.png
+PARADISE	PARADISE 23	https://chunithm.sega.jp/profile-maker/storage/chara/chunithm-paradise/thumbnail/0023_p34.png
+PARADISE	PARADISE 24	https://chunithm.sega.jp/profile-maker/storage/chara/chunithm-paradise/thumbnail/0024_p40.png
+PARADISE	PARADISE 25	https://chunithm.sega.jp/profile-maker/storage/chara/chunithm-paradise/thumbnail/0025_p41.png
+PARADISE	PARADISE 26	https://chunithm.sega.jp/profile-maker/storage/chara/chunithm-paradise/thumbnail/0026_p42.png
+PARADISE	PARADISE 27	https://chunithm.sega.jp/profile-maker/storage/chara/chunithm-paradise/thumbnail/0027_p43.png
+PARADISE	PARADISE 28	https://chunithm.sega.jp/profile-maker/storage/chara/chunithm-paradise/thumbnail/0028_p44.png
+PARADISE	PARADISE 29	https://chunithm.sega.jp/profile-maker/storage/chara/chunithm-paradise/thumbnail/0029_p45.png
+PARADISE	PARADISE 30	https://chunithm.sega.jp/profile-maker/storage/chara/chunithm-paradise/thumbnail/0030_p17.png
+STAR	STAR 01	https://chunithm.sega.jp/profile-maker/storage/chara/chunithm-star/thumbnail/0001_cs1.png
+STAR	STAR 02	https://chunithm.sega.jp/profile-maker/storage/chara/chunithm-star/thumbnail/0002_cs2.png
+STAR	STAR 03	https://chunithm.sega.jp/profile-maker/storage/chara/chunithm-star/thumbnail/0003_cs3.png
+STAR	STAR 04	https://chunithm.sega.jp/profile-maker/storage/chara/chunithm-star/thumbnail/0004_cs4.png
+STAR	STAR 05	https://chunithm.sega.jp/profile-maker/storage/chara/chunithm-star/thumbnail/0005_cs5.png
+STAR	STAR 06	https://chunithm.sega.jp/profile-maker/storage/chara/chunithm-star/thumbnail/0006_cs6.png
+STAR	STAR 07	https://chunithm.sega.jp/profile-maker/storage/chara/chunithm-star/thumbnail/0007_cs7.png
+STAR	STAR 08	https://chunithm.sega.jp/profile-maker/storage/chara/chunithm-star/thumbnail/0008_cs8.png
+STAR	STAR 09	https://chunithm.sega.jp/profile-maker/storage/chara/chunithm-star/thumbnail/0009_cs9.png
+STAR	STAR 10	https://chunithm.sega.jp/profile-maker/storage/chara/chunithm-star/thumbnail/0010_cs10.png
+STAR	STAR 11	https://chunithm.sega.jp/profile-maker/storage/chara/chunithm-star/thumbnail/0011_cs11.png
+STAR	STAR 12	https://chunithm.sega.jp/profile-maker/storage/chara/chunithm-star/thumbnail/0012_cs12.png
+STAR	STAR 13	https://chunithm.sega.jp/profile-maker/storage/chara/chunithm-star/thumbnail/0013_cs14.png
+STAR	STAR 14	https://chunithm.sega.jp/profile-maker/storage/chara/chunithm-star/thumbnail/0014_cs15.png
+STAR	STAR 15	https://chunithm.sega.jp/profile-maker/storage/chara/chunithm-star/thumbnail/0015_cs16.png
+STAR	STAR 16	https://chunithm.sega.jp/profile-maker/storage/chara/chunithm-star/thumbnail/0016_cs17.png
+STAR	STAR 17	https://chunithm.sega.jp/profile-maker/storage/chara/chunithm-star/thumbnail/0017_cs18.png
+STAR	STAR 18	https://chunithm.sega.jp/profile-maker/storage/chara/chunithm-star/thumbnail/0018_cs19.png
+STAR	STAR 19	https://chunithm.sega.jp/profile-maker/storage/chara/chunithm-star/thumbnail/0019_cs20.png
+STAR	STAR 20	https://chunithm.sega.jp/profile-maker/storage/chara/chunithm-star/thumbnail/0020_cso1.png
+STAR	STAR 21	https://chunithm.sega.jp/profile-maker/storage/chara/chunithm-star/thumbnail/0021_cs21.png
+STAR	STAR 22	https://chunithm.sega.jp/profile-maker/storage/chara/chunithm-star/thumbnail/0022_cs22.png
+STAR	STAR 23	https://chunithm.sega.jp/profile-maker/storage/chara/chunithm-star/thumbnail/0023_cs23.png
+STAR	STAR 24	https://chunithm.sega.jp/profile-maker/storage/chara/chunithm-star/thumbnail/0024_cs25.png
+STAR	STAR 25	https://chunithm.sega.jp/profile-maker/storage/chara/chunithm-star/thumbnail/0025_cs26.png
+STAR	STAR 26	https://chunithm.sega.jp/profile-maker/storage/chara/chunithm-star/thumbnail/0026_cs27.png
+STAR	STAR 27	https://chunithm.sega.jp/profile-maker/storage/chara/chunithm-star/thumbnail/0027_cs28.png
+STAR	STAR 28	https://chunithm.sega.jp/profile-maker/storage/chara/chunithm-star/thumbnail/0028_cs29.png
+STAR	STAR 29	https://chunithm.sega.jp/profile-maker/storage/chara/chunithm-star/thumbnail/0029_cs33.png
+STAR	STAR 30	https://chunithm.sega.jp/profile-maker/storage/chara/chunithm-star/thumbnail/0030_cs34.png
+STAR	STAR 31	https://chunithm.sega.jp/profile-maker/storage/chara/chunithm-star/thumbnail/0031_cs35.png
+STAR	STAR 32	https://chunithm.sega.jp/profile-maker/storage/chara/chunithm-star/thumbnail/0032_cs36.png
+STAR	STAR 33	https://chunithm.sega.jp/profile-maker/storage/chara/chunithm-star/thumbnail/0033_cs37.png
+STAR	STAR 34	https://chunithm.sega.jp/profile-maker/storage/chara/chunithm-star/thumbnail/0034_cso7.png
+SUN	SUN 01	https://chunithm.sega.jp/profile-maker/storage/chara/chunithm-sun/thumbnail/0001_s_1_1.png
+SUN	SUN 02	https://chunithm.sega.jp/profile-maker/storage/chara/chunithm-sun/thumbnail/0002_s_1_2.png
+SUN	SUN 03	https://chunithm.sega.jp/profile-maker/storage/chara/chunithm-sun/thumbnail/0003_s_1_3.png
+SUN	SUN 04	https://chunithm.sega.jp/profile-maker/storage/chara/chunithm-sun/thumbnail/0004_s_1_4.png
+SUN	SUN 05	https://chunithm.sega.jp/profile-maker/storage/chara/chunithm-sun/thumbnail/0005_s_1_5.png
+SUN	SUN 06	https://chunithm.sega.jp/profile-maker/storage/chara/chunithm-sun/thumbnail/0006_s_1_6.png
+SUN	SUN 07	https://chunithm.sega.jp/profile-maker/storage/chara/chunithm-sun/thumbnail/0007_s_1_7.png
+SUN	SUN 08	https://chunithm.sega.jp/profile-maker/storage/chara/chunithm-sun/thumbnail/0008_s_2_1.png
+SUN	SUN 09	https://chunithm.sega.jp/profile-maker/storage/chara/chunithm-sun/thumbnail/0009_s_2_2.png
+SUN	SUN 10	https://chunithm.sega.jp/profile-maker/storage/chara/chunithm-sun/thumbnail/0010_s_2_3.png
+SUN	SUN 11	https://chunithm.sega.jp/profile-maker/storage/chara/chunithm-sun/thumbnail/0011_s_2_4.png
+SUN	SUN 12	https://chunithm.sega.jp/profile-maker/storage/chara/chunithm-sun/thumbnail/0012_s_3_1.png
+SUN	SUN 13	https://chunithm.sega.jp/profile-maker/storage/chara/chunithm-sun/thumbnail/0013_s_3_2.png
+SUN	SUN 14	https://chunithm.sega.jp/profile-maker/storage/chara/chunithm-sun/thumbnail/0014_s_3_3.png
+SUN	SUN 15	https://chunithm.sega.jp/profile-maker/storage/chara/chunithm-sun/thumbnail/0015_s_3_4.png
+SUN	SUN 16	https://chunithm.sega.jp/profile-maker/storage/chara/chunithm-sun/thumbnail/0016_s_others_5.png
+SUN	SUN 17	https://chunithm.sega.jp/profile-maker/storage/chara/chunithm-sun/thumbnail/0017_s_4_1.png
+SUN	SUN 18	https://chunithm.sega.jp/profile-maker/storage/chara/chunithm-sun/thumbnail/0018_s_4_2.png
+SUN	SUN 19	https://chunithm.sega.jp/profile-maker/storage/chara/chunithm-sun/thumbnail/0019_s_4_3.png
+SUN	SUN 20	https://chunithm.sega.jp/profile-maker/storage/chara/chunithm-sun/thumbnail/0020_s_4_4.png
+SUN	SUN 21	https://chunithm.sega.jp/profile-maker/storage/chara/chunithm-sun/thumbnail/0021_s_4_5.png
+SUN	SUN 22	https://chunithm.sega.jp/profile-maker/storage/chara/chunithm-sun/thumbnail/0022_s_5_1.png
+SUN	SUN 23	https://chunithm.sega.jp/profile-maker/storage/chara/chunithm-sun/thumbnail/0023_s_5_2.png
+SUN	SUN 24	https://chunithm.sega.jp/profile-maker/storage/chara/chunithm-sun/thumbnail/0024_s_5_3.png
+SUN	SUN 25	https://chunithm.sega.jp/profile-maker/storage/chara/chunithm-sun/thumbnail/0025_s_5_4.png
+SUN	SUN 26	https://chunithm.sega.jp/profile-maker/storage/chara/chunithm-sun/thumbnail/0026_s_6_1.png
+SUN	SUN 27	https://chunithm.sega.jp/profile-maker/storage/chara/chunithm-sun/thumbnail/0027_s_6_2.png
+SUN	SUN 28	https://chunithm.sega.jp/profile-maker/storage/chara/chunithm-sun/thumbnail/0028_s_6_3.png
+SUN	SUN 29	https://chunithm.sega.jp/profile-maker/storage/chara/chunithm-sun/thumbnail/0029_s_6_4.png
+SUN	SUN 30	https://chunithm.sega.jp/profile-maker/storage/chara/chunithm-sun/thumbnail/0030_s_6_5.png
+SUN	SUN 31	https://chunithm.sega.jp/profile-maker/storage/chara/chunithm-sun/thumbnail/0031_s_ex_1.png
+SUN	SUN 32	https://chunithm.sega.jp/profile-maker/storage/chara/chunithm-sun/thumbnail/0032_s_ex_2.png
+SUN	SUN 33	https://chunithm.sega.jp/profile-maker/storage/chara/chunithm-sun/thumbnail/0033_s_ex_3.png
+SUN	SUN 34	https://chunithm.sega.jp/profile-maker/storage/chara/chunithm-sun/thumbnail/0034_s_ex_4.png
+SUN	SUN 35	https://chunithm.sega.jp/profile-maker/storage/chara/chunithm-sun/thumbnail/0035_s_ex_5.png
+SUN	SUN 36	https://chunithm.sega.jp/profile-maker/storage/chara/chunithm-sun/thumbnail/0036_s_sin.png
+VERSE	VERSE 01	https://chunithm.sega.jp/profile-maker/storage/chara/chunithm-verse/thumbnail/0001_v_1_1.png
+VERSE	VERSE 02	https://chunithm.sega.jp/profile-maker/storage/chara/chunithm-verse/thumbnail/0002_v_1_2.png
+VERSE	VERSE 03	https://chunithm.sega.jp/profile-maker/storage/chara/chunithm-verse/thumbnail/0003_v_1_3.png
+VERSE	VERSE 04	https://chunithm.sega.jp/profile-maker/storage/chara/chunithm-verse/thumbnail/0004_v_1_4.png
+VERSE	VERSE 05	https://chunithm.sega.jp/profile-maker/storage/chara/chunithm-verse/thumbnail/0005_v_1_5.png
+VERSE	VERSE 06	https://chunithm.sega.jp/profile-maker/storage/chara/chunithm-verse/thumbnail/0006_v_1_6.png
+VERSE	VERSE 07	https://chunithm.sega.jp/profile-maker/storage/chara/chunithm-verse/thumbnail/0007_v_1_7.png
+VERSE	VERSE 08	https://chunithm.sega.jp/profile-maker/storage/chara/chunithm-verse/thumbnail/0008_v_2_1.png
+VERSE	VERSE 09	https://chunithm.sega.jp/profile-maker/storage/chara/chunithm-verse/thumbnail/0009_v_2_2.png
+VERSE	VERSE 10	https://chunithm.sega.jp/profile-maker/storage/chara/chunithm-verse/thumbnail/0010_v_2_3.png
+VERSE	VERSE 11	https://chunithm.sega.jp/profile-maker/storage/chara/chunithm-verse/thumbnail/0011_v_2_4.png
+VERSE	VERSE 12	https://chunithm.sega.jp/profile-maker/storage/chara/chunithm-verse/thumbnail/0012_v_3_1.png
+VERSE	VERSE 13	https://chunithm.sega.jp/profile-maker/storage/chara/chunithm-verse/thumbnail/0013_v_3_2.png
+VERSE	VERSE 14	https://chunithm.sega.jp/profile-maker/storage/chara/chunithm-verse/thumbnail/0014_v_3_3.png
+VERSE	VERSE 15	https://chunithm.sega.jp/profile-maker/storage/chara/chunithm-verse/thumbnail/0015_v_3_4.png
+VERSE	VERSE 16	https://chunithm.sega.jp/profile-maker/storage/chara/chunithm-verse/thumbnail/0016_v_4_1.png
+VERSE	VERSE 17	https://chunithm.sega.jp/profile-maker/storage/chara/chunithm-verse/thumbnail/0017_v_u_1.png
+VERSE	VERSE 18	https://chunithm.sega.jp/profile-maker/storage/chara/chunithm-verse/thumbnail/0018_v_u_2.png
+VERSE	VERSE 19	https://chunithm.sega.jp/profile-maker/storage/chara/chunithm-verse/thumbnail/0019_v_u_3.png
+VERSE	VERSE 20	https://chunithm.sega.jp/profile-maker/storage/chara/chunithm-verse/thumbnail/0020_v_u_4.png
+VERSE	VERSE 21	https://chunithm.sega.jp/profile-maker/storage/chara/chunithm-verse/thumbnail/0021_v_o_1.png
+VERSE	VERSE 22	https://chunithm.sega.jp/profile-maker/storage/chara/chunithm-verse/thumbnail/0022_v_o_2.png
+VERSE	VERSE 23	https://chunithm.sega.jp/profile-maker/storage/chara/chunithm-verse/thumbnail/0023_v_o_3.png
+VERSE	VERSE 24	https://chunithm.sega.jp/profile-maker/storage/chara/chunithm-verse/thumbnail/0024_v_o_4.png
+X-VERSE	X-VERSE 03	https://chunithm.sega.jp/profile-maker/storage/chara/chunithm-x-verse/thumbnail/0003_v_1_3.png
+X-VERSE	X-VERSE 04	https://chunithm.sega.jp/profile-maker/storage/chara/chunithm-x-verse/thumbnail/0004_v_1_4.png
+X-VERSE	X-VERSE 05	https://chunithm.sega.jp/profile-maker/storage/chara/chunithm-x-verse/thumbnail/0005_v_1_5.png
+X-VERSE	X-VERSE 06	https://chunithm.sega.jp/profile-maker/storage/chara/chunithm-x-verse/thumbnail/0006_v_1_6.png
+X-VERSE	X-VERSE 07	https://chunithm.sega.jp/profile-maker/storage/chara/chunithm-x-verse/thumbnail/0007_v_1_7.png
+X-VERSE	X-VERSE 08	https://chunithm.sega.jp/profile-maker/storage/chara/chunithm-x-verse/thumbnail/0008_v_1_8.png
+X-VERSE	X-VERSE 09	https://chunithm.sega.jp/profile-maker/storage/chara/chunithm-x-verse/thumbnail/0009_v_1_9.png
+X-VERSE	X-VERSE 10	https://chunithm.sega.jp/profile-maker/storage/chara/chunithm-x-verse/thumbnail/0010_v_1_10.png
+X-VERSE	X-VERSE 11	https://chunithm.sega.jp/profile-maker/storage/chara/chunithm-x-verse/thumbnail/0011_v_1_11.png
+X-VERSE	X-VERSE 12	https://chunithm.sega.jp/profile-maker/storage/chara/chunithm-x-verse/thumbnail/0012_v_1_12.png
+X-VERSE	X-VERSE 13	https://chunithm.sega.jp/profile-maker/storage/chara/chunithm-x-verse/thumbnail/0013_v_1_13.png
+X-VERSE	X-VERSE 14	https://chunithm.sega.jp/profile-maker/storage/chara/chunithm-x-verse/thumbnail/0014_v_1_14.png
+X-VERSE	X-VERSE 15	https://chunithm.sega.jp/profile-maker/storage/chara/chunithm-x-verse/thumbnail/0015_v_1_15.png
+X-VERSE	X-VERSE 16	https://chunithm.sega.jp/profile-maker/storage/chara/chunithm-x-verse/thumbnail/0016_v_1_16.png
+X-VERSE	X-VERSE 17	https://chunithm.sega.jp/profile-maker/storage/chara/chunithm-x-verse/thumbnail/0017_v_1_17.png
+X-VERSE	X-VERSE 18	https://chunithm.sega.jp/profile-maker/storage/chara/chunithm-x-verse/thumbnail/0018_v_1_18.png
+X-VERSE	X-VERSE 19	https://chunithm.sega.jp/profile-maker/storage/chara/chunithm-x-verse/thumbnail/0019_v_1_19.png
+X-VERSE	X-VERSE 20	https://chunithm.sega.jp/profile-maker/storage/chara/chunithm-x-verse/thumbnail/0020_v_1_20.png
+X-VERSE	X-VERSE 21	https://chunithm.sega.jp/profile-maker/storage/chara/chunithm-x-verse/thumbnail/0021_v_1_21.png
+X-VERSE	X-VERSE 22	https://chunithm.sega.jp/profile-maker/storage/chara/chunithm-x-verse/thumbnail/0022_v_1_22.png
+X-VERSE	X-VERSE 23	https://chunithm.sega.jp/profile-maker/storage/chara/chunithm-x-verse/thumbnail/0023_v_1_23.png
+X-VERSE	X-VERSE 24	https://chunithm.sega.jp/profile-maker/storage/chara/chunithm-x-verse/thumbnail/0024_v_1_24.png
+X-VERSE	X-VERSE 25	https://chunithm.sega.jp/profile-maker/storage/chara/chunithm-x-verse/thumbnail/0025_v_1_25.png
+X-VERSE	X-VERSE 26	https://chunithm.sega.jp/profile-maker/storage/chara/chunithm-x-verse/thumbnail/0026_v_1_26.png
+X-VERSE	X-VERSE 27	https://chunithm.sega.jp/profile-maker/storage/chara/chunithm-x-verse/thumbnail/0027_v_1_27.png
+X-VERSE	X-VERSE 28	https://chunithm.sega.jp/profile-maker/storage/chara/chunithm-x-verse/thumbnail/0028_v_1_28.png
+X-VERSE	X-VERSE 29	https://chunithm.sega.jp/profile-maker/storage/chara/chunithm-x-verse/thumbnail/0029_v_1_29.png
+X-VERSE	X-VERSE 30	https://chunithm.sega.jp/profile-maker/storage/chara/chunithm-x-verse/thumbnail/0030_v_1_30.png
+X-VERSE	X-VERSE 31	https://chunithm.sega.jp/profile-maker/storage/chara/chunithm-x-verse/thumbnail/0031_v_1_31.png
+X-VERSE	X-VERSE 32	https://chunithm.sega.jp/profile-maker/storage/chara/chunithm-x-verse/thumbnail/0032_v_1_32.png
+X-VERSE	X-VERSE 33	https://chunithm.sega.jp/profile-maker/storage/chara/chunithm-x-verse/thumbnail/0033_v_1_33.png
+X-VERSE	X-VERSE 34	https://chunithm.sega.jp/profile-maker/storage/chara/chunithm-x-verse/thumbnail/0034_v_1_34.png
+X-VERSE	X-VERSE 35	https://chunithm.sega.jp/profile-maker/storage/chara/chunithm-x-verse/thumbnail/0035_v_1_35.png
+X-VERSE	X-VERSE 36	https://chunithm.sega.jp/profile-maker/storage/chara/chunithm-x-verse/thumbnail/0036_v_1_36.png
+X-VERSE	X-VERSE 37	https://chunithm.sega.jp/profile-maker/storage/chara/chunithm-x-verse/thumbnail/0037_v_1_37.png
+X-VERSE	X-VERSE 38	https://chunithm.sega.jp/profile-maker/storage/chara/chunithm-x-verse/thumbnail/0038_v_1_38.png
+X-VERSE	X-VERSE 39	https://chunithm.sega.jp/profile-maker/storage/chara/chunithm-x-verse/thumbnail/0039_v_1_39.png
+X-VERSE	X-VERSE 40	https://chunithm.sega.jp/profile-maker/storage/chara/chunithm-x-verse/thumbnail/0040_v_1_40.png
+X-VERSE	X-VERSE 41	https://chunithm.sega.jp/profile-maker/storage/chara/chunithm-x-verse/thumbnail/0041_v_1_41.png
+X-VERSE	X-VERSE 42	https://chunithm.sega.jp/profile-maker/storage/chara/chunithm-x-verse/thumbnail/0042_v_1_42.png
+Class	I	https://chunithm.sega.jp/profile-maker/storage/parts/classemblem/classemblem_01.png
+Class	I	https://chunithm.sega.jp/profile-maker/storage/parts/classemblem/classemblem_01_00.png
+Class	II	https://chunithm.sega.jp/profile-maker/storage/parts/classemblem/classemblem_02.png
+Class	II	https://chunithm.sega.jp/profile-maker/storage/parts/classemblem/classemblem_02_00.png
+Class	III	https://chunithm.sega.jp/profile-maker/storage/parts/classemblem/classemblem_03.png
+Class	III	https://chunithm.sega.jp/profile-maker/storage/parts/classemblem/classemblem_03_00.png
+Class	IV	https://chunithm.sega.jp/profile-maker/storage/parts/classemblem/classemblem_04.png
+Class	IV	https://chunithm.sega.jp/profile-maker/storage/parts/classemblem/classemblem_04_00.png
+Class	V	https://chunithm.sega.jp/profile-maker/storage/parts/classemblem/classemblem_05.png
+Class	V	https://chunithm.sega.jp/profile-maker/storage/parts/classemblem/classemblem_05_00.png
+Class	∞	https://chunithm.sega.jp/profile-maker/storage/parts/classemblem/classemblem_06.png
+Class	∞	https://chunithm.sega.jp/profile-maker/storage/parts/classemblem/classemblem_06_00.png
+Irodorimidori	Irodorimidori 01	https://chunithm.sega.jp/profile-maker/storage/chara/irodori-midori/thumbnail/0001_i1.png
+Irodorimidori	Irodorimidori 02	https://chunithm.sega.jp/profile-maker/storage/chara/irodori-midori/thumbnail/0002_i2.png
+Irodorimidori	Irodorimidori 03	https://chunithm.sega.jp/profile-maker/storage/chara/irodori-midori/thumbnail/0003_i3.png
+Irodorimidori	Irodorimidori 04	https://chunithm.sega.jp/profile-maker/storage/chara/irodori-midori/thumbnail/0004_i4.png
+Irodorimidori	Irodorimidori 05	https://chunithm.sega.jp/profile-maker/storage/chara/irodori-midori/thumbnail/0005_i5.png
+Irodorimidori	Irodorimidori 06	https://chunithm.sega.jp/profile-maker/storage/chara/irodori-midori/thumbnail/0006_i6.png
+Irodorimidori	Irodorimidori 07	https://chunithm.sega.jp/profile-maker/storage/chara/irodori-midori/thumbnail/0007_i7.png
+Irodorimidori	Irodorimidori 08	https://chunithm.sega.jp/profile-maker/storage/chara/irodori-midori/thumbnail/0008_i23.png
+Irodorimidori	Irodorimidori 09	https://chunithm.sega.jp/profile-maker/storage/chara/irodori-midori/thumbnail/0009_i30.png
+Irodorimidori	Irodorimidori 10	https://chunithm.sega.jp/profile-maker/storage/chara/irodori-midori/thumbnail/0010_i32.png
+Irodorimidori	Irodorimidori 11	https://chunithm.sega.jp/profile-maker/storage/chara/irodori-midori/thumbnail/0011_i33.png
+Irodorimidori	Irodorimidori 12	https://chunithm.sega.jp/profile-maker/storage/chara/irodori-midori/thumbnail/0012_i54.png
+Irodorimidori	Irodorimidori 13	https://chunithm.sega.jp/profile-maker/storage/chara/irodori-midori/thumbnail/0013_i46.png
+Irodorimidori	Irodorimidori 14	https://chunithm.sega.jp/profile-maker/storage/chara/irodori-midori/thumbnail/0014_i47.png
+Map icons	Map icons 01	https://chunithm.sega.jp/profile-maker/storage/chara/mapicon/illustration/0001_mapicon_00000001.png
+Map icons	Map icons 02	https://chunithm.sega.jp/profile-maker/storage/chara/mapicon/illustration/0002_mapicon_00000002.png
+Map icons	Map icons 03	https://chunithm.sega.jp/profile-maker/storage/chara/mapicon/illustration/0003_mapicon_00000003.png
+Map icons	Map icons 04	https://chunithm.sega.jp/profile-maker/storage/chara/mapicon/illustration/0004_mapicon_00000004.png
+Map icons	Map icons 05	https://chunithm.sega.jp/profile-maker/storage/chara/mapicon/illustration/0005_mapicon_00000005.png
+Map icons	Map icons 06	https://chunithm.sega.jp/profile-maker/storage/chara/mapicon/illustration/0006_mapicon_00000006.png
+Map icons	Map icons 07	https://chunithm.sega.jp/profile-maker/storage/chara/mapicon/illustration/0007_mapicon_00000007.png
+Map icons	Map icons 08	https://chunithm.sega.jp/profile-maker/storage/chara/mapicon/illustration/0008_mapicon_00000008.png
+Map icons	Map icons 09	https://chunithm.sega.jp/profile-maker/storage/chara/mapicon/illustration/0009_mapicon_00000009.png
+Map icons	Map icons 10	https://chunithm.sega.jp/profile-maker/storage/chara/mapicon/illustration/0010_mapicon_00000010.png
+Map icons	Map icons 11	https://chunithm.sega.jp/profile-maker/storage/chara/mapicon/illustration/0011_mapicon_00000011.png
+Map icons	Map icons 12	https://chunithm.sega.jp/profile-maker/storage/chara/mapicon/illustration/0012_mapicon_00000012.png
+Map icons	Map icons 13	https://chunithm.sega.jp/profile-maker/storage/chara/mapicon/illustration/0013_mapicon_00000013.png
+Map icons	Map icons 14	https://chunithm.sega.jp/profile-maker/storage/chara/mapicon/illustration/0014_mapicon_00000014.png
+Map icons	Map icons 15	https://chunithm.sega.jp/profile-maker/storage/chara/mapicon/illustration/0015_mapicon_00000015.png
+Map icons	Map icons 16	https://chunithm.sega.jp/profile-maker/storage/chara/mapicon/illustration/0016_mapicon_00000016.png
+Map icons	Map icons 17	https://chunithm.sega.jp/profile-maker/storage/chara/mapicon/illustration/0017_mapicon_00000017.png
+Map icons	Map icons 18	https://chunithm.sega.jp/profile-maker/storage/chara/mapicon/illustration/0018_mapicon_00000018.png
+Map icons	Map icons 19	https://chunithm.sega.jp/profile-maker/storage/chara/mapicon/illustration/0019_mapicon_00000019.png
+Map icons	Map icons 20	https://chunithm.sega.jp/profile-maker/storage/chara/mapicon/illustration/0020_mapicon_00000020.png
+Map icons	Map icons 21	https://chunithm.sega.jp/profile-maker/storage/chara/mapicon/illustration/0021_mapicon_00000021.png
+Map icons	Map icons 22	https://chunithm.sega.jp/profile-maker/storage/chara/mapicon/illustration/0022_mapicon_00000022.png
+Map icons	Map icons 23	https://chunithm.sega.jp/profile-maker/storage/chara/mapicon/illustration/0023_mapicon_00000023.png
+Map icons	Map icons 24	https://chunithm.sega.jp/profile-maker/storage/chara/mapicon/illustration/0024_mapicon_00000024.png
+Map icons	Map icons 25	https://chunithm.sega.jp/profile-maker/storage/chara/mapicon/illustration/0025_mapicon_00000025.png
+Map icons	Map icons 26	https://chunithm.sega.jp/profile-maker/storage/chara/mapicon/illustration/0026_mapicon_00000026.png
+Map icons	Map icons 27	https://chunithm.sega.jp/profile-maker/storage/chara/mapicon/illustration/0027_mapicon_00000027.png
+Map icons	Map icons 28	https://chunithm.sega.jp/profile-maker/storage/chara/mapicon/illustration/0028_mapicon_00000028.png
+Map icons	Map icons 29	https://chunithm.sega.jp/profile-maker/storage/chara/mapicon/illustration/0029_mapicon_00000029.png
+Map icons	Map icons 30	https://chunithm.sega.jp/profile-maker/storage/chara/mapicon/illustration/0030_mapicon_00000030.png
+Map icons	Map icons 31	https://chunithm.sega.jp/profile-maker/storage/chara/mapicon/illustration/0031_mapicon_00000031.png
+Map icons	Map icons 32	https://chunithm.sega.jp/profile-maker/storage/chara/mapicon/illustration/0032_mapicon_00000032.png
+Map icons	Map icons 33	https://chunithm.sega.jp/profile-maker/storage/chara/mapicon/illustration/0033_mapicon_00000033.png
+Map icons	Map icons 34	https://chunithm.sega.jp/profile-maker/storage/chara/mapicon/illustration/0034_mapicon_00000034.png
+Map icons	Map icons 36	https://chunithm.sega.jp/profile-maker/storage/chara/mapicon/illustration/0036_mapicon_00000036.png
+Map icons	Map icons 37	https://chunithm.sega.jp/profile-maker/storage/chara/mapicon/illustration/0037_mapicon_00000037.png
+Map icons	Map icons 38	https://chunithm.sega.jp/profile-maker/storage/chara/mapicon/illustration/0038_mapicon_00000038.png
+Map icons	Map icons 40	https://chunithm.sega.jp/profile-maker/storage/chara/mapicon/illustration/0040_mapicon_00000040.png
+Map icons	Map icons 43	https://chunithm.sega.jp/profile-maker/storage/chara/mapicon/illustration/0043_mapicon_00000043.png
+Map icons	Map icons 44	https://chunithm.sega.jp/profile-maker/storage/chara/mapicon/illustration/0044_mapicon_00000044.png
+Map icons	Map icons 45	https://chunithm.sega.jp/profile-maker/storage/chara/mapicon/illustration/0045_mapicon_00000045.png
+Map icons	Map icons 46	https://chunithm.sega.jp/profile-maker/storage/chara/mapicon/illustration/0046_mapicon_00000046.png
+Map icons	Map icons 47	https://chunithm.sega.jp/profile-maker/storage/chara/mapicon/illustration/0047_mapicon_00000047.png
+Map icons	Map icons 48	https://chunithm.sega.jp/profile-maker/storage/chara/mapicon/illustration/0048_mapicon_00000048.png
+Map icons	Map icons 49	https://chunithm.sega.jp/profile-maker/storage/chara/mapicon/illustration/0049_mapicon_00000049.png
+Map icons	Map icons 50	https://chunithm.sega.jp/profile-maker/storage/chara/mapicon/illustration/0050_mapicon_00000050.png
+Map icons	Map icons 51	https://chunithm.sega.jp/profile-maker/storage/chara/mapicon/illustration/0051_mapicon_00000051.png
+Map icons	Map icons 55	https://chunithm.sega.jp/profile-maker/storage/chara/mapicon/illustration/0055_mapicon_00000055.png
+Map icons	Map icons 56	https://chunithm.sega.jp/profile-maker/storage/chara/mapicon/illustration/0056_mapicon_00000056.png
+Map icons	Map icons 59	https://chunithm.sega.jp/profile-maker/storage/chara/mapicon/illustration/0059_mapicon_00000059.png
+Map icons	Map icons 63	https://chunithm.sega.jp/profile-maker/storage/chara/mapicon/illustration/0063_mapicon_00000063.png
+Map icons	Map icons 64	https://chunithm.sega.jp/profile-maker/storage/chara/mapicon/illustration/0064_mapicon_00000064.png
+Map icons	Map icons 65	https://chunithm.sega.jp/profile-maker/storage/chara/mapicon/illustration/0065_mapicon_00000065.png
+Map icons	Map icons 68	https://chunithm.sega.jp/profile-maker/storage/chara/mapicon/illustration/0068_mapicon_00000068.png
+Map icons	Map icons 71	https://chunithm.sega.jp/profile-maker/storage/chara/mapicon/illustration/0071_mapicon_00000071.png
+Map icons	Map icons 75	https://chunithm.sega.jp/profile-maker/storage/chara/mapicon/illustration/0075_mapicon_00000075.png
+Map icons	Map icons 76	https://chunithm.sega.jp/profile-maker/storage/chara/mapicon/illustration/0076_mapicon_00000076.png
+Map icons	Map icons 79	https://chunithm.sega.jp/profile-maker/storage/chara/mapicon/illustration/0079_mapicon_00000079.png
+Map icons	Map icons 82	https://chunithm.sega.jp/profile-maker/storage/chara/mapicon/illustration/0082_mapicon_00001001.png
+SEGA previews	マリーメイア・クレスケンス	https://info-chunithm.sega.jp/wp-content/uploads/2022/05/e5d21a16287ed4b5b18fa8db61dba7f4.png
+SEGA previews	D4DJ Groovy Mix • 01	https://info-chunithm.sega.jp/wp-content/uploads/2022/04/b73d072a355e39e3301bc49f6000cef0.png
+SEGA previews	Cosmic Princess Kaguya! • 01	https://info-chunithm.sega.jp/wp-content/uploads/2099/12/79b5f60a61b70b701cb870e0375265a7.png
+SEGA previews	Cosmic Princess Kaguya! • 02	https://info-chunithm.sega.jp/wp-content/uploads/2099/12/6a5bb27344130f6368a0633681d247e8.png
+SEGA previews	からめる • 01	https://info-chunithm.sega.jp/wp-content/uploads/2099/12/2b45e6f24f8fc5ad9121c8b7ae342ae3.png
+SEGA previews	HARDCORE TANO*C • 05	https://info-chunithm.sega.jp/wp-content/uploads/2099/12/221501e3ddd692bd5f6a30f1fce21872.png
+SEGA previews	HARDCORE TANO*C • 06	https://info-chunithm.sega.jp/wp-content/uploads/2099/12/1cf81074c75548087c5c5f4cdd37f54a.png
+SEGA previews	Nornis • 01	https://info-chunithm.sega.jp/wp-content/uploads/2024/12/4e81c47f3fe9c45a129aa13af68dd593.png
+SEGA previews	神椿市協奏中。 • 01	https://info-chunithm.sega.jp/wp-content/uploads/2025/04/200f2f23121b7b8c628abb4f5b19ada3.png
+SEGA previews	Street Fighter 6 • 01	https://info-chunithm.sega.jp/wp-content/uploads/2024/11/8f61f982c206d4eea4d7c86e8aa8ffd6.png
+SEGA previews	Link! Like! Love Live! • 01	https://info-chunithm.sega.jp/wp-content/uploads/2025/09/671103d86f4e60b4ba3fd1cf9934473b.png
+SEGA previews	Touhou Project × BOOKOFF • 01	https://info-chunithm.sega.jp/wp-content/uploads/2025/08/1d639ab0c5fab4b4893b33ffbec04719.png
+SEGA previews	PinocchioP • 01	https://info-chunithm.sega.jp/wp-content/uploads/2025/01/13808782bc7c1fa6913ece1fb7cbca7e.png
+SEGA previews	Watanare • 01	https://info-chunithm.sega.jp/wp-content/uploads/2026/12/e9201f6d7776b382db8dfcd59c40b0cd.png
+SEGA previews	Watanare • 02	https://info-chunithm.sega.jp/wp-content/uploads/2026/12/d88a4a7822daa458a4cc5cd5d5a49d2f.png
+SEGA previews	Kasane Teto • 01	https://info-chunithm.sega.jp/wp-content/uploads/2026/01/58f296a2e3d19523dbc3531f0e9b5cdf.png
+SEGA previews	Kasane Teto • 02	https://info-chunithm.sega.jp/wp-content/uploads/2026/01/36b19ff8e3b351fc5036a76b65d9704d.png
+SEGA previews	Milky Subway • 01	https://info-chunithm.sega.jp/wp-content/uploads/2026/06/0ecdf70de469367ae2f04d7419d9b833.png
+SEGA previews	Doki Doki Literature Club! • Sayori	https://info-chunithm.sega.jp/wp-content/uploads/2026/06/2b270f3dabe00e8715bf9d13a5e96ffb.png
+SEGA previews	Doki Doki Literature Club! • Yuri	https://info-chunithm.sega.jp/wp-content/uploads/2026/06/8964075f3037f3d6d306d7bf186e5d85.png
+SEGA previews	Doki Doki Literature Club! • Monika	https://info-chunithm.sega.jp/wp-content/uploads/2026/06/baca307ef109a02a2e8eff8d2ba1dcc9.png
+SEGA previews	Doki Doki Literature Club! • Natsuki	https://info-chunithm.sega.jp/wp-content/uploads/2026/06/48a70ef8c5017837d55dac6152b0a299.png
+Mate PLUS	ORIGIN FOREVER	https://info-chunithm.sega.jp/wp-content/uploads/2099/12/c1113e9417111945b0c0880b9298ceae.png
+Mate PLUS	ORIGIN PLUS FOREVER	https://info-chunithm.sega.jp/wp-content/uploads/2099/12/c1113e9417111945b0c0880b9298ceae.png
+Mate PLUS	AIR FOREVER	https://info-chunithm.sega.jp/wp-content/uploads/2099/12/c1113e9417111945b0c0880b9298ceae.png
+Mate PLUS	AIR PLUS FOREVER	https://info-chunithm.sega.jp/wp-content/uploads/2099/12/c1113e9417111945b0c0880b9298ceae.png
+Special titles	Invitation	https://chunithm.org/basic/images/ultima-title.png
+Special titles	ハルシナイト	https://info-chunithm.sega.jp/wp-content/uploads/2099/12/12a002f574a87b4b15b5412c31d6c9d9.png
+Special titles	神推し	https://chunithm.org/basic/images/verse-titles-2.png
+Details	NEW 15 · high resolution	https://chunithm.sega.jp/profile-maker/storage/chara/chunithm-new/thumbnail/0015_n_1b8.png
+Details	Chuni Penguin · high resolution	https://chunithm.sega.jp/profile-maker/storage/chara/chunithm/thumbnail/0001_c1.png
+Details	Illustrated · Gameplay · high resolution	https://chunithm.org/basic/images/player-card.png
+Details	Illustrated · plate margins	https://chunithm.org/basic/images/player-card.png

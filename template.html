@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#f7f8fa">
+<meta name="description" content="Make a CHUNITHM player badge with a custom name, rating, team, artwork and ALL JUSTICE song title. Export as PNG or SVG.">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src data: blob:; style-src 'unsafe-inline'; script-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<title>CHUNITHM • Badge Studio</title>
+<style>/*STYLE*/</style>
+</head>
+<body>
+<header>
+ <div class="top wrap">
+  <div class="branding"><div class="logotype"><svg viewBox="0 0 50 40" aria-hidden="true"><path d="M14 2H48L35 38H1Z" fill="#ffd731"/><path d="M10 29L24 9H30L16 29ZM22 29L36 9H42L28 29Z" fill="#12171f"/></svg>CHUNITHM</div><span>Badge Studio</span></div>
+  <nav>
+   <button data-go="undo" class="square" title="Undo (⌘Z)" aria-label="Undo"><i data-ico="undo"></i></button>
+   <button data-go="redo" class="square" title="Redo (⇧⌘Z)" aria-label="Redo"><i data-ico="redo"></i></button>
+   <button data-go="reset" class="square" title="Reset badge" aria-label="Reset badge"><i data-ico="reset"></i></button><span class="rule"></span>
+   <button data-go="open" class="small" title="Open a saved project" aria-label="Open project"><i data-ico="open"></i><span>Open</span></button>
+   <button data-go="save" class="small outlined" title="Save project with artwork"><i data-ico="save"></i>Save<span class="long"> project</span></button>
+  </nav>
+ </div>
+</header>
+<main class="wrap">
+ <section class="left">
+  <div class="board">
+   <div class="stage" id="stage" data-background="dots">
+    <div class="stagebar"><div class="status"><b></b>LIVE PREVIEW</div>
+     <div id="bgModes" class="modes">
+      <button data-bg="dots" title="Light grid" aria-label="Light grid"><i data-ico="sun"></i></button>
+      <button data-bg="check" title="Transparency grid" aria-label="Transparency grid"><i data-ico="grid"></i></button>
+      <button data-bg="dark" title="Dark" aria-label="Dark"><i data-ico="moon"></i></button>
+      <button data-bg="game" title="In-game background" aria-label="In-game background"><i data-ico="game"></i></button>
+     </div>
+    </div>
+    <div id="cardWrap"><div id="preview">Preparing artwork…</div></div>
+    <div class="stagebar lower"><span id="dimensions"></span><button class="square" data-go="zoom" aria-label="Enlarge preview" title="Enlarge preview"><i data-ico="expand"></i></button></div>
+   </div>
+   <div class="exports">
+    <div class="split"><button class="primary" data-go="png"><i data-ico="down"></i>Download PNG</button><select aria-label="Export scale" title="Export scale" id="scale"><option value="1">1×</option><option value="2">2×</option><option value="3" selected>3×</option><option value="4">4×</option></select></div>
+    <button class="outlined" data-go="svg" title="Download standalone SVG"><i data-ico="file"></i>SVG</button>
+    <div class="copybox"><button data-go="copyMenu" aria-expanded="false" class="outlined"><i data-ico="copy"></i>Copy<i data-ico="chevron"></i></button>
+     <div id="copyMenu" hidden>
+      <button data-go="copyPNG">Copy image</button><button data-go="copySVG">Copy SVG code</button>
+      <button data-go="copyMD">Copy Markdown</button><button data-go="copyURL">Copy image data URL</button><button data-go="copySettings">Copy design code</button>
+     </div>
+    </div>
+   </div>
+  </div>
+  <div class="styles"><div class="section-title"><h2>Style presets</h2><button class="textBtn" data-go="shuffle"><i data-ico="shuffle"></i>Shuffle art</button></div><div id="styles"></div>
+   <div class="examples"><span>Original examples at 1×</span><div class="flex"><button data-go="example" data-index="0" class="small outlined">Mate PLUS</button><button data-go="example" data-index="1" class="small outlined">Gameplay</button></div></div>
+  </div>
+ </section>
+ <section class="controls">
+  <div class="tabs" id="tabs" role="tablist" aria-label="Edit badge">
+   <button data-tab="Profile" role="tab"><i data-ico="user"></i>Profile</button>
+   <button data-tab="Artwork" role="tab"><i data-ico="photo"></i>Artwork</button>
+   <button data-tab="Ranks" role="tab"><i data-ico="award"></i>Ranks</button>
+   <button data-tab="Extras" role="tab"><i data-ico="more"></i>Extras</button>
+  </div>
+  <div id="fields" role="tabpanel"></div>
+ </section>
+</main>
+<footer class="wrap"><span>Unofficial fan tool &nbsp;·&nbsp; CHUNITHM artwork © SEGA and respective owners</span><!--WEB_LINKS--><button data-go="about" class="textBtn"><i data-ico="help"></i>Help &amp; credits</button></footer>
+<dialog id="modal"><div class="modalTitle"><div><h2 id="modalTitle"></h2><p id="modalDescription"></p></div><button class="square" aria-label="Close" data-go="close"><i data-ico="x"></i></button></div><div id="modalBody"></div></dialog>
+<input type="file" id="file" accept="image/png,image/jpeg,image/webp,image/avif" hidden>
+<input type="file" id="project" accept=".json,application/json" hidden>
+<div id="notice" role="status" aria-live="polite"></div>
+<noscript>Enable JavaScript to edit and export badges.</noscript>
+<script id="songsData" type="application/json">/*SONGS*/</script>
+<script id="graphics" type="application/json">/*ART*/</script>
+<script>
+/*ENGINE*/
+/*UI*/
+</script>
+</body></html>
